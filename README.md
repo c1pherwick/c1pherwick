@@ -1,50 +1,23 @@
-# hey, i'm rex 👋
+# Hi, I'm Bishnu Neupane 👋
 
-just a developer who likes building stuff and learning along the way.
+Computer Engineering student at NCIT, Nepal. Learning cybersecurity from the
+low level up — C and Python basics, Linux, and hands-on projects.
 
-### what i'm doing
+## What I'm building
 
-* working on random projects that seem interesting
-* learning new technologies when i need them
-* contributing to open source when i can
-* breaking things and figuring out how to fix them
+- **PulseDrop** — LAN file sharing, chat & calls for Android, end-to-end encrypted pairing
+- **UNI Event Hub** — event coordination platform (Node.js + React + CockroachDB)
+- **Field Notes** — my blog on low-level systems and security: https://blogs.bishnuneupane13.com.np
+- **Log Analyzer** — Python CLI that flags brute-force IPs in Linux auth logs
+- **NebNotes** — study-notes site for Grade 11/12 with MCQs and past papers
 
-### tech i use
+## Currently
 
-**languages**
+- Writing a book on reverse engineering (binary internals, assembly, software security)
+- Learning C, Python, Linux and networking — low-level first
 
-`Python` `JavaScript` `TypeScript` `Java` `HTML` `CSS`
+## Links
 
-**tools**
-
-`React` `Node.js` `Git` `Docker` `VS Code`
-
----
-
-### github stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rexuxx&show_icons=true&theme=github_dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rexuxx&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
----
-
-### contribution graph
-
-![snake animation](https://github.com/rexuxx/rexuxx/blob/output/github-contribution-grid-snake.svg)
-
----
-
-### currently
-
-* building things
-* learning things
-* probably rewriting something that already worked
-
-### contact
-
-* GitHub: @rexuxx
-* LinkedIn: rexuxx
-
-thanks for stopping by.
+- Portfolio: https://bishnuneupane13.com.np
+- Blog: https://blogs.bishnuneupane13.com.np
+- LinkedIn: https://www.linkedin.com/in/bishnuneup4ne
